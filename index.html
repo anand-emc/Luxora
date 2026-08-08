@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luxora — Elevate Your Everyday Style</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Top Bar -->
+<div class="top-bar">
+  <div class="container top-bar-inner">
+    <div class="top-bar-left">
+      <span>Free shipping on all orders over $50</span>
+      <span class="divider">|</span>
+      <span>Easy returns</span>
+    </div>
+    <div class="top-bar-right">
+      <a href="#">Help &amp; Support</a>
+      <a href="#">Track Order</a>
+      <span class="currency">USD <span class="caret">▾</span></span>
+    </div>
+  </div>
+</div>
+
+<!-- Header / Nav -->
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#" class="logo">Luxora<span class="dot">.</span></a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="#" class="active">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">Categories</a>
+      <a href="#">Deals</a>
+      <a href="#">New Arrivals</a>
+      <div class="pages-dropdown">
+        <a href="#" id="pagesToggle">Pages <span class="caret">⌄</span></a>
+        <div class="dropdown-menu" id="pagesMenu">
+          <a href="#">About Us</a>
+          <a href="#">Contact</a>
+          <a href="#">FAQ</a>
+          <a href="#">Blog</a>
+        </div>
+      </div>
+    </nav>
+
+    <div class="header-icons">
+      <button class="icon-btn" id="searchBtn" aria-label="Search">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+      </button>
+      <button class="icon-btn" id="accountBtn" aria-label="Account">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.4 3.6-8 8-8s8 3.6 8 8"/></svg>
+      </button>
+      <button class="icon-btn" id="wishlistBtn" aria-label="Wishlist">
+        <svg viewBox="0 0 24 24"><path d="M12 21s-7.5-4.9-10-9.5C.4 8 2 4 6 4c2.2 0 3.7 1.2 4.5 2.4C11.3 5.2 12.8 4 15 4c4 0 5.6 4 4 7.5C19.5 16.1 12 21 12 21z"/></svg>
+        <span class="badge" id="wishlistCount">0</span>
+      </button>
+      <button class="icon-btn" id="cartBtn" aria-label="Cart">
+        <svg viewBox="0 0 24 24"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.7 13.4a2 2 0 0 0 2 1.6h9.7a2 2 0 0 0 2-1.6L23 6H6"/></svg>
+        <span class="badge" id="cartCount">0</span>
+      </button>
+    </div>
+
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+
+  <div class="search-panel" id="searchPanel">
+    <div class="container">
+      <input type="text" placeholder="Search for products..." id="searchInput">
+      <button id="searchClose">✕</button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero Section -->
+<section class="hero container">
+  <div class="hero-card">
+    <div class="hero-content">
+      <span class="hero-badge">NEW COLLECTION 2024</span>
+      <h1>Elevate Your<br>Everyday Style</h1>
+      <p>Discover premium quality products crafted for comfort, style and performance.</p>
+      <div class="hero-buttons">
+        <button class="btn btn-dark" id="shopNowBtn">Shop Now</button>
+        <button class="btn btn-light" id="viewCollectionBtn">View Collection</button>
+      </div>
+    </div>
+    <div class="hero-image">
+      <svg viewBox="0 0 520 560" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMax slice">
+        <rect width="520" height="560" fill="#e7dbc9"/>
+        <!-- man -->
+        <g>
+          <ellipse cx="185" cy="140" rx="46" ry="52" fill="#c9a27a"/>
+          <rect x="120" y="185" width="130" height="230" rx="30" fill="#cbb694"/>
+          <rect x="120" y="330" width="130" height="230" rx="10" fill="#d8cbb2"/>
+        </g>
+        <!-- woman -->
+        <g>
+          <ellipse cx="360" cy="130" rx="42" ry="50" fill="#8a5a3b"/>
+          <path d="M300 120 q60 -30 100 10 l10 60 q-70 20 -120 0 z" fill="#4a3627"/>
+          <rect x="300" y="175" width="130" height="220" rx="30" fill="#f2ede4"/>
+          <rect x="300" y="330" width="130" height="230" rx="10" fill="#d8cbb2"/>
+        </g>
+      </svg>
+    </div>
+
+    <div class="hero-features">
+      <div class="feature">
+        <svg viewBox="0 0 24 24"><rect x="1" y="7" width="15" height="10" rx="1"/><path d="M16 10h4l3 3v4h-7z"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/></svg>
+        <div>
+          <strong>Free Shipping</strong>
+          <span>On orders over $50</span>
+        </div>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24"><path d="M17 1l4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="M7 23l-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg>
+        <div>
+          <strong>Easy Returns</strong>
+          <span>30 days return policy</span>
+        </div>
+      </div>
+      <div class="feature">
+        <svg viewBox="0 0 24 24"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6z"/></svg>
+        <div>
+          <strong>Secure Payment</strong>
+          <span>100% secure checkout</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Categories -->
+<section class="categories container">
+  <div class="category-item" data-cat="Men">
+    <div class="category-circle">
+      <svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#e2e2e2"/><circle cx="50" cy="36" r="18" fill="#5a5a5a"/><rect x="24" y="56" width="52" height="44" rx="10" fill="#2b2b2b"/></svg>
+    </div>
+    <h4>Men</h4>
+    <span>120+ Items</span>
+  </div>
+  <div class="category-item" data-cat="Women">
+    <div class="category-circle">
+      <svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#f0e6da"/><circle cx="50" cy="34" r="17" fill="#8a5a3b"/><rect x="26" y="52" width="48" height="48" rx="12" fill="#e8ded0"/></svg>
+    </div>
+    <h4>Women</h4>
+    <span>150+ Items</span>
+  </div>
+  <div class="category-item" data-cat="Shoes">
+    <div class="category-circle">
+      <svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#ece3d6"/><path d="M20 65 q10 -25 35 -25 q10 0 15 8 q15 2 20 15 q2 8 -6 8 h-58 q-8 0 -6 -6z" fill="#f5f5f5" stroke="#ccc" stroke-width="1.5"/></svg>
+    </div>
+    <h4>Shoes</h4>
+    <span>200+ Items</span>
+  </div>
+  <div class="category-item" data-cat="Bags">
+    <div class="category-circle">
+      <svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#e9ddc9"/><path d="M38 40 q0 -18 12 -18 q12 0 12 18" fill="none" stroke="#5a4632" stroke-width="4"/><rect x="28" y="40" width="44" height="38" rx="6" fill="#a9734a"/></svg>
+    </div>
+    <h4>Bags</h4>
+    <span>80+ Items</span>
+  </div>
+  <div class="category-item" data-cat="Watches">
+    <div class="category-circle">
+      <svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#e6e6e6"/><circle cx="50" cy="50" r="22" fill="#222"/><circle cx="50" cy="50" r="17" fill="#f5f5f0"/><rect x="47" y="20" width="6" height="10" fill="#222"/><rect x="47" y="70" width="6" height="10" fill="#222"/></svg>
+    </div>
+    <h4>Watches</h4>
+    <span>60+ Items</span>
+  </div>
+  <div class="category-item" data-cat="Accessories">
+    <div class="category-circle">
+      <svg viewBox="0 0 100 100"><rect width="100" height="100" fill="#efe6d8"/><ellipse cx="38" cy="52" rx="14" ry="10" fill="#333"/><ellipse cx="64" cy="52" rx="14" ry="10" fill="#333"/><rect x="50" y="50" width="6" height="3" fill="#333"/></svg>
+    </div>
+    <h4>Accessories</h4>
+    <span>100+ Items</span>
+  </div>
+</section>
+
+<!-- Promo Banners -->
+<section class="promo-banners container">
+  <div class="promo-card promo-sale">
+    <div class="promo-content">
+      <span class="promo-tag">SUMMER SALE</span>
+      <h3>Up to 50%<br>Off</h3>
+      <p>On selected items</p>
+      <button class="btn btn-dark small">Shop Now</button>
+    </div>
+    <svg class="promo-img" viewBox="0 0 300 260"><rect width="300" height="260" fill="#e7dcc7"/><path d="M110 100 q0 -30 25 -30 q25 0 25 30" fill="none" stroke="#5a4632" stroke-width="6"/><rect x="90" y="100" width="90" height="80" rx="10" fill="#a9734a"/></svg>
+  </div>
+  <div class="promo-card promo-new">
+    <div class="promo-content">
+      <span class="promo-tag">NEW ARRIVALS</span>
+      <h3>Discover The<br>Latest Trends</h3>
+      <button class="btn btn-dark small">Explore Now</button>
+    </div>
+    <svg class="promo-img" viewBox="0 0 300 260"><rect width="300" height="260" fill="#ded2ba"/><ellipse cx="120" cy="140" rx="38" ry="26" fill="#3a2c22"/><ellipse cx="190" cy="140" rx="38" ry="26" fill="#3a2c22"/><rect x="155" y="138" width="16" height="6" fill="#3a2c22"/></svg>
+  </div>
+</section>
+
+<!-- Trending Products -->
+<section class="trending container">
+  <div class="trending-header">
+    <h2>Trending Products</h2>
+    <a href="#" class="view-all">View All →</a>
+  </div>
+  <div class="product-grid" id="productGrid">
+    <!-- products injected by JS -->
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
